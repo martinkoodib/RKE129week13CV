@@ -1,0 +1,79 @@
+{
+    "first_name": "Martin",
+    "last_name": "Sillaste",
+    "age": 22,
+    "occupation": "Student",
+    "nationality": "Estonian",
+    "gender": "Male",
+    "contact": {
+        "email": "martinsillaste@gmail.com",
+        "phone": "+372 5688 8838",
+        "address": "Krüsanteemi tee 15"
+    },
+    "about_me": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quam suscipit nobis cum tenetur exercitationem omnis! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam optio dignissimos repellendus, quidem cumque vel.",
+    "experience": [
+        {
+            "years": "2020-2022",
+            "title": "Job Title 1",
+            "company": "Company XYZ",
+            "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo iure dicta nulla voluptate recusandae quibusdam nisi atque aliquid quos, amet non sapiente ab. Nihil dolorum laboriosam eaque, est earum ad!"
+        },
+        {
+            "years": "2022-2024",
+            "title": "Job Title 2",
+            "company": "Company XYZ",
+            "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo iure dicta nulla voluptate recusandae quibusdam nisi atque aliquid quos, amet non sapiente ab. Nihil dolorum laboriosam eaque, est earum ad!"
+        },
+        {
+            "years": "2024-Present",
+            "title": "Job Title 3",
+            "company": "Company XYZ",
+            "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo iure dicta nulla voluptate recusandae quibusdam nisi atque aliquid quos, amet non sapiente ab. Nihil dolorum laboriosam eaque, est earum ad!"
+        }
+    ],
+    "education": [
+        {
+            "years": "2020-2022",
+            "title": "Degree Title 1",
+            "school": "School XYZ",
+            "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo iure dicta nulla voluptate recusandae quibusdam nisi atque aliquid quos, amet non sapiente ab. Nihil dolorum laboriosam eaque, est earum ad!"
+        },
+        {
+            "years": "2022-2024",
+            "title": "Degree Title 2",
+            "school": "School XYZ",
+            "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo iure dicta nulla voluptate recusandae quibusdam nisi atque aliquid quos, amet non sapiente ab. Nihil dolorum laboriosam eaque, est earum ad!"
+        },
+        {
+            "years": "2024-Present",
+            "title": "Degree Title 3",
+            "school": "School XYZ",
+            "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo iure dicta nulla voluptate recusandae quibusdam nisi atque aliquid quos, amet non sapiente ab. Nihil dolorum laboriosam eaque, est earum ad!"
+        }
+    ],
+    "skills": [
+        "Skill name",
+        "Skill name",
+        "Skill name",
+        "Skill name",
+        "Skill name",
+        "Skill name"
+    ],
+    "certifications": [
+        {
+            "title": "Certification Title 1",
+            "school": "School XYZ",
+            "year": "20XX"
+        },
+        {
+            "title": "Certification Title 2",
+            "school": "School XYZ",
+            "year": "20XX"
+        },
+        {
+            "title": "Certification Title 3",
+            "school": "School XYZ",
+            "year": "20XX"
+        }
+    ]
+}
